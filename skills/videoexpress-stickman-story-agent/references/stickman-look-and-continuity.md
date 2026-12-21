@@ -1,0 +1,3 @@
+# Stickman style
+
+White circular head, expressive drawn eyes and eyebrows, clean ink contours, matte cel colors, thin black arms and legs with separate hands and shoes. One master per protagonist and distinct recurring supporting stickmen. All humans stay stickmen unless user changes style. Use overlap, scale and layered illustrated scenery. Fixed location geography and camera side; track incoming pose, new action, outgoing pose and next start, prop ownership and eyelines. Use references to preserve identity and layout, not a neutral pose. Every video starts from the supplied keyframe, describes one main action and camera move, uses causal order and states the endpoint. Repeat style and identity locks. Avoid text, duplicates, morphs and extra limbs. See Sections 2–6.

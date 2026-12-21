@@ -1,0 +1,3 @@
+# Narration and editing
+
+Default Beau Whitaker. Short 3–5 second lines in the integrated TTS dialog, visual motion in the video prompt. Narration Video on, Lipsync HD off, Advanced Mode off. Create audio then submit one video. Track jobs and prepare the next image. Integrated generation needs v4 validation. If unavailable use Section 7 fallback: editor CloneVoice narration on track 2 plus Video Only visuals on track 1. Right-click Add to Timeline in planned order, Auto Align, preserve complete speech, trim visual surplus and save unique project. Export High / FullHD / mp4 and verify it opens in My Videos.
